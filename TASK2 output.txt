@@ -1,0 +1,36 @@
+
+
+SAMPLE MAIL:
+
+
+From: Microsoft Support
+
+Email address: johnsmith@gmail.com
+
+Date: February 26, 2019
+
+Subject: IT Information
+
+Email body:
+
+"URGENT", Your Mailbox is Full, You Will Not Be Able To Send Any Other Mails, CLICK HERE To Verify Account.
+
+Action requested: Click a link to verify the account.
+
+
+
+
+OBSERVATION:
+
+
+I searched and collected some Phishing emails from Carnegie Mellon University's official website
+
+I examined the email header for discrepancies and i used Google Admin Toolbox Messageheader
+
+Examined the email to find whether any suspicious links or attachments are attached and found a text " CLICK HERE " as a hyperlink which leaded me to a login page where it asked me my login credentials
+
+The mail also created Urgency in its context claiming that the Mailbox is full for the user and they wont receive any mail if not verified
+
+The sender's email ID is JohnSmith@gmail.com but claiming that they are from Microsoft Support team . if it was a official email from Microsoft , it will be from a official Microsoft domain
+
+Found Grammatical error and unnecessary use of capitalised words in between the context
